@@ -100,28 +100,28 @@ export default {
                     </template>
                     <h3>Submission Requirements</h3>
                     <p>
-                        Achieved the record without using hacks (however, FPS bypass is allowed, up to 360fps)
+                        The gameplay must be able to  be seen 100% of the time for it to be accepted
                     </p>
                     <p>
-                        Achieved the record on the level that is listed on the site - please check the level ID before you submit a record
+                        The level must be 100% ball or the level will not get accept
                     </p>
                     <p>
-                        Have either source audio or clicks/taps in the video. Edited audio only does not count
+                        The level must be at least five seconds long
                     </p>
                     <p>
-                        The recording must have a previous attempt and entire death animation shown before the completion, unless the completion is on the first attempt. Everyplay records are exempt from this
+                        The challenge can not have unfair gameplay like a random trigger deciding if you beat the level or not but however if the gameplay is unique you may use the random trigger
                     </p>
                     <p>
-                        The recording must also show the player hit the endwall, or the completion will be invalidated.
+                        The levels deco should not have flashing lights everywhere because it may cause medical harm
                     </p>
                     <p>
-                        Do not use secret routes or bug routes
+                        The level does not have to be decorated
                     </p>
                     <p>
-                        Do not use easy modes, only a record of the unmodified level qualifies
+                        You must at least have a structuring and not just airy layouts
                     </p>
                     <p>
-                        Once a level falls onto the Legacy List, we accept records for it for 24 hours after it falls off, then afterwards we never accept records for said level
+                        For more information and to submit levels please join the discord!
                     </p>
                 </div>
             </div>
