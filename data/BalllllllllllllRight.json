@@ -6,7 +6,11 @@
     "verifier": "K1nglert",
     "verification": "https://youtu.be/2ND7D_OMSiA?si=WWmURVWv8328-vgT",
     "percentToQualify": "100",
-    "password": "Free To Copy",
+    "password": "14/100",
     "records": [
+        {
+            "user": "Mittens",
+            "percent": 100
+        }
     ]
 }
