@@ -6,18 +6,13 @@
     },
     {
         "role": "admin",
-        "name": "List Admin",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "name": "Mittens",
+        "link": "https://youtube.com/@mittens1929?si=bsxKL04vxqlkCALy"
     },
     {
-        "role": "helper",
-        "name": "List Helper",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
-    },
-    {
-        "role": "trial",
-        "name": "Trial List Helper",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "role": "admin",
+        "name": "ConnerLopGD",
+        "link": "https://www.youtube.com/channel/UCWPEVIj6mMAPHrhhAtblgpg"
     },
     {
         "role": "dev",
