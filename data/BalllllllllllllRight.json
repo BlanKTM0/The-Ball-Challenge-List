@@ -10,7 +10,8 @@
     "records": [
         {
             "user": "Mittens",
-            "percent": 100
+            "percent": 100,
+            "hz": 60
         }
     ]
 }
