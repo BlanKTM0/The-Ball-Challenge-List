@@ -18,8 +18,10 @@
             "percent":100,
             "hz":240
         },
+        {
         "user": "Mittens",
         "percent": 100,
         "hz": 60
+        }
     ]
 }
