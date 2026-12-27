@@ -6,7 +6,7 @@
     "verifier": "rogatek",
     "verification": "https://youtu.be/4zkcbIqUoK8?si=HwIUeeivXPeBHnKn",
     "percentToQualify": 100,
-    "password": "?/100",
+    "password": "68/100",
     "records": [   
         {
             "user": "kylelikesvr",
@@ -17,6 +17,9 @@
             "user":"BlanKTM",
             "percent":100,
             "hz":240
-        }
+        },
+        "user": "Mittens",
+        "percent": 100,
+        "hz": 60
     ]
 }
